@@ -1,0 +1,20 @@
+{
+  "r2": 0.9752,
+  "rmse_tco2e_ha": 0.2805,
+  "mae_tco2e_ha": 0.2203,
+  "n_train": 1200,
+  "n_test": 300,
+  "feature_importances": {
+    "soil_ph": 0.0014,
+    "clay_pct": 0.0191,
+    "sand_pct": 0.0059,
+    "baseline_soc_g_kg": 0.0116,
+    "annual_rainfall_mm": 0.104,
+    "mean_temp_c": 0.0016,
+    "no_till": 0.1539,
+    "cover_cropping": 0.0916,
+    "agroforestry": 0.3855,
+    "biochar": 0.1985,
+    "ndvi_mean": 0.0269
+  }
+}
